@@ -1,0 +1,15 @@
+GEOSPATIAL DATA ANALYSIS REPORT
+
+Demand Per Store by Region:
+   Region  DemandPerStore
+Hyderabad    24000.000000
+Bangalore    22500.000000
+  Chennai    45000.000000
+   Mumbai    25000.000000
+     Pune    50000.000000
+    Delhi    24444.444444
+  Kolkata    40000.000000
+Ahmedabad    46666.666667
+
+Recommended Expansion Region:
+Pune
